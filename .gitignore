@@ -1,0 +1,16 @@
+# 환경 변수 및 민감 정보 제외
+.env
+.env.*
+!.env.example
+
+# 의존성 패키지
+node_modules/
+
+# 런타임 임시 작업 디렉터리 (소스코드 다운로드 및 분석 결과물)
+downloads/
+results/
+
+# 로그 및 OS 임시 파일
+*.log
+.DS_Store
+Thumbs.db
